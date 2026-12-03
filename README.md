@@ -14,7 +14,7 @@
     height="270"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=OpenBigc&layout=compact&langs_count=6&hide_border=true"
+    src="https://raw.githubusercontent.com/OpenBigc/github-vibe-stats/main/previews/ai-top-langs-light.svg"
     height="270"
   />
 </p>
