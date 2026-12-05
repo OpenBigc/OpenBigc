@@ -10,12 +10,9 @@
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=OpenBigc&show_icons=true&hide_border=true"
-    height="270"
-  />
-  <img
-    src="https://raw.githubusercontent.com/OpenBigc/OpenBigc/main/assets/gpt-vibe-stats.svg"
-    height="270"
+    src="https://raw.githubusercontent.com/OpenBigc/OpenBigc/main/assets/gpt-vibe-stats.svg?v=combined"
+    alt="GitHub Vibe Stats"
+    width="748"
   />
 </p>
 
