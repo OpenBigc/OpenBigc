@@ -14,7 +14,7 @@
     height="270"
   />
   <img
-    src="https://raw.githubusercontent.com/OpenBigc/github-vibe-stats/main/previews/ai-top-langs-light.svg"
+    src="https://raw.githubusercontent.com/OpenBigc/github-vibe-stats/main/previews/light/openai.svg"
     height="270"
   />
 </p>
