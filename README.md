@@ -10,9 +10,9 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/OpenBigc/OpenBigc/10ee49c6ddd0caec9f88ca857cf087b1997f7963/assets/gpt-vibe-stats.svg"
+    src="https://raw.githubusercontent.com/OpenBigc/OpenBigc/3f4477e38e72468b1da068c9b118d85aed251b6c/assets/gpt-vibe-stats.svg"
     alt="GitHub Vibe Stats"
-    width="748"
+    width="832"
   />
 </p>
 
