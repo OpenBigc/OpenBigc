@@ -19,10 +19,6 @@
   />
 </p>
 
-<p align="center">
-  <sub>GPT character design by <a href="https://www.pixiv.net/artworks/148186519">ZipZipPipe</a>. Chibi turnaround by <a href="https://selinlee.github.io/ai-moe-atlas/zh/chibi/#openai">SelinLee / AI Moe Atlas</a>. Front-view crop with background removed for noncommercial use.</sub>
-</p>
-
 ## About
 
 - Research focus: **Large Language Models (LLM)**
