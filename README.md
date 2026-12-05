@@ -14,9 +14,13 @@
     height="270"
   />
   <img
-    src="https://raw.githubusercontent.com/OpenBigc/github-vibe-stats/main/previews/light/openai.svg"
+    src="https://raw.githubusercontent.com/OpenBigc/OpenBigc/main/assets/gpt-vibe-stats.svg"
     height="270"
   />
+</p>
+
+<p align="center">
+  <sub>GPT character design by <a href="https://www.pixiv.net/artworks/148186519">ZipZipPipe</a>. Chibi turnaround by <a href="https://selinlee.github.io/ai-moe-atlas/zh/chibi/#openai">SelinLee / AI Moe Atlas</a>. Front-view crop with background removed for noncommercial use.</sub>
 </p>
 
 ## About
