@@ -10,7 +10,7 @@
 
 <p align="center">
   <img
-    src="https://github-vibe-stats.vercel.app/api/profile?username=OpenBigc&amp;most_used_ai=gpt&amp;theme=default&amp;langs_count=6&amp;hide_title=true"
+    src="https://github-vibe-stats.vercel.app/api/profile?username=OpenBigc&amp;most_used_ai=gpt&amp;theme=default&amp;langs_count=6&amp;hide_title=true&amp;v=5e7acf6"
     alt="GitHub Vibe Stats"
     width="832"
   />
